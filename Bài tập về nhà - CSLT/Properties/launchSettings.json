@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Bài tập về nhà - CSLT": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
