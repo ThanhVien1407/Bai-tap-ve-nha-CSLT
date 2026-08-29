@@ -1,5 +1,5 @@
 # 31251025064 - Võ Thanh Viễn
-## 👨‍🎓 Thông tin sinh viên
+## 👤 Thông tin sinh viên
 * **Họ và tên:** Võ Thanh Viên
 * **Mã số sinh viên:** 31251025064
 * **Trường:** Đại học Kinh tế TP.HCM (UEH)
